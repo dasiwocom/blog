@@ -1,0 +1,12 @@
+siteName: Blog
+contentDir: content
+outputDir: public
+defaultTheme: light
+showOutline: true
+showGraph: true
+hoverPreview: true
+# The top-bar language switcher has been removed from the template.
+# This key is kept only so old configs still parse.
+languageSwitcher: false
+# Custom domain: written into public/CNAME so Actions deploys keep the binding.
+cname: blog.dasiwo.com
